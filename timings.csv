@@ -1,0 +1,35 @@
+# Cycle counts: median of the eBACS/SUPERCOP measurements (bench.cr.yp.to, accessed 2026-11-14).
+# dev = aarch64-pi3aplus (Raspberry Pi 3 A+, Cortex-A53, BCM2837B0, 1400 MHz, supercop-20251114)
+# srv = amd64-samba (Intel Xeon E3-1220 v5, Skylake, 3000 MHz)
+# Short inputs: hash/XOF 64 bytes; AEAD 64-byte message + 64-byte associated data (c/B x 128).
+primitive,platform,cycles,clock_mhz,source
+KG,dev,125266,1400,pi3aplus kyber512 keygen
+EN,dev,258374,1400,pi3aplus kyber512 enc
+DE,dev,376631,1400,pi3aplus kyber512 dec
+KG,srv,22556,3000,samba mlkem512 keygen
+EN,srv,24323,3000,samba mlkem512 enc
+DE,srv,25803,3000,samba mlkem512 dec
+KDF,dev,1571,1400,pi3aplus asconxofav12 24.55 c/B x 64 B
+KDF,srv,1520,3000,samba asconxofav12 23.75 c/B x 64 B
+AEAD,dev,1594,1400,pi3aplus ascon128av12 64+64 enc 12.45 c/B x 128 B
+AEAD,srv,1500,3000,samba ascon128av12 64+64 enc 11.72 c/B x 128 B
+H,dev,2195,1400,pi3aplus sha256 64 B 34.30 c/B x 64
+H,srv,2909,3000,samba sha256 64 B 45.45 c/B x 64 (unstable measurement)
+AEGIS,dev,13428,1400,pi3aplus aegis128l 64+64 104.91 c/B x 128
+AEGIS,srv,223,3000,samba aegis128l 64+64 1.74 c/B x 128
+AES,dev,17147,1400,pi3aplus aes128gcmv1 (T:) 64+64 133.96 c/B x 128
+AES,srv,757,3000,samba aes128gcm 64+64 5.91 c/B x 128
+SM,dev,532550,1400,pi3aplus nistp256 shared secret
+SM,srv,156567,3000,samba nistp256 shared secret
+EN768,dev,401144,1400,pi3aplus kyber768 enc
+DE768,dev,562253,1400,pi3aplus kyber768 dec
+EN768,srv,38572,3000,samba mlkem768 enc
+DE768,srv,40277,3000,samba mlkem768 dec
+SG44,dev,3472735,1400,pi3aplus dilithium2 sign 59 B (unstable measurement)
+VF44,dev,794718,1400,pi3aplus dilithium2 verify 59 B
+SG44,srv,214704,3000,samba dilithium2 sign 59 B (unstable measurement)
+VF44,srv,88264,3000,samba dilithium2 verify 59 B
+SG65,dev,3472735,1400,lower bound: dilithium3 not measured on pi3aplus -> dilithium2 sign
+VF65,dev,794718,1400,lower bound: dilithium3 not measured on pi3aplus -> dilithium2 verify
+SG65,srv,314355,3000,samba dilithium3 sign 59 B (unstable measurement)
+VF65,srv,143878,3000,samba dilithium3 verify 59 B
