@@ -5,6 +5,12 @@ title: "ZETA: Zone-based edge-assisted ticket authentication for the Internet of
 version: 1.0.0
 date-released: 2026-12-04
 license: MIT
+abstract: >-
+  Supplementary Material S1 of the article "ZETA: Zone-based edge-assisted
+  ticket authentication for the Internet of Drones". The Python cost model
+  computes the computation, communication and energy costs of ZETA and of the
+  compared post-quantum authentication schemes from public eBACS benchmark
+  measurements, and reproduces Tables 2 and 4-6 and Figs. 8-10 of the article.
 repository-code: "https://github.com/Imene-Achouri/ZETA-IoD"
 authors:
   - family-names: Achouri
