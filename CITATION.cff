@@ -3,6 +3,7 @@ message: "If you use this material, please cite it as below."
 type: software
 title: "ZETA: Zone-based edge-assisted ticket authentication for the Internet of Drones -- Supplementary Material S1 (cost model)"
 version: 1.0.0
+doi: "10.5281/zenodo.24833532"
 date-released: 2026-12-04
 license: MIT
 abstract: >-

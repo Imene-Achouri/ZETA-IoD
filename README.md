@@ -1,5 +1,7 @@
 # ZETA: Zone-based edge-assisted ticket authentication for the Internet of Drones
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24833532.svg)](https://doi.org/10.5281/zenodo.24833532)
+
 **Supplementary Material S1: cost model of the performance analysis (Section 6)**
 
 This repository contains the cost model used in the performance analysis of the article
@@ -62,7 +64,11 @@ Hash/XOF: 64-byte input. AEAD: 64-byte message and 64 bytes of associated data.
 
 ## How to cite
 
-If you use this material, please cite the article above (see also `CITATION.cff`).
+If you use this material, please cite the article above and this archive:
+
+> I. Achouri, Y. Achouri, H. Moumen, M. Babes. *ZETA: Zone-based edge-assisted ticket authentication for the Internet of Drones -- Supplementary Material S1 (cost model)*, version v1.0.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.24833532
+
+The DOI of all versions is [10.5281/zenodo.24833531](https://doi.org/10.5281/zenodo.24833531). See also `CITATION.cff`.
 
 ## License
 
